@@ -1,0 +1,14 @@
+{
+  "envId": "resumeai-pro-d5gql4vpq34e14857",
+  "version": "2.0",
+  "functions": [
+    {
+      "name": "resumeai-api",
+      "handler": "index.main",
+      "runtime": "Nodejs18.15",
+      "timeout": 90,
+      "memorySize": 512,
+      "installDependency": false
+    }
+  ]
+}
